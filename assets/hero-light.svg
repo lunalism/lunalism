@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
   <title id="title">Byungjin Choi — lunalism</title>
-  <desc id="desc">IT Infrastructure, Product Engineering, and iOS</desc>
+  <desc id="desc">IT Infrastructure, Product Engineering, iOS and macOS</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#ffffff"/>
@@ -27,7 +27,7 @@
   <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif">
     <text x="54" y="72" font-size="15" font-weight="700" letter-spacing="7" fill="#4d8fe8">LUNALISM</text>
     <text x="54" y="132" font-size="48" font-weight="760" fill="#101828">Byungjin Choi</text>
-    <text x="54" y="171" font-size="20" font-weight="620" fill="#26364a">IT Infrastructure · Product Engineering · iOS</text>
+    <text x="54" y="171" font-size="20" font-weight="620" fill="#26364a">IT Infrastructure · Product Engineering · iOS &amp; macOS</text>
     <text x="54" y="211" font-size="17" fill="#627086">Build useful things. Keep the complexity underneath.</text>
 
     <rect x="54" y="244" width="184" height="38" rx="10" fill="#e9f3ff"/>
