@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#060606"/><stop offset=".55" stop-color="#000000"/><stop offset="1" stop-color="#111111"/></linearGradient>
+ <linearGradient id="g1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#efefef"/></linearGradient>
+ <linearGradient id="g2"><stop stop-color="#e0e0e0"/><stop offset="1" stop-color="#c8c8c8"/></linearGradient>
+ <linearGradient id="g3"><stop stop-color="#bcbcbc"/><stop offset="1" stop-color="#9b9b9b"/></linearGradient>
+ <linearGradient id="g4"><stop stop-color="#979797"/><stop offset="1" stop-color="#777777"/></linearGradient>
+ <linearGradient id="g5"><stop stop-color="#656565"/><stop offset="1" stop-color="#444444"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="1024" height="1024" rx="242" fill="url(#bg)"/>
+<path d="M185 390 Q185 382 195 382 L282 382 Q290 382 291 391 L291 793 Q291 803 281 803 L196 803 Q185 803 185 793Z" fill="url(#g1)"/>
+<path d="M328 341 Q328 331 340 331 L418 331 Q427 331 429 341 L429 708 Q429 718 420 718 L338 718 Q328 718 328 709Z" fill="url(#g2)"/>
+<path d="M470 302 Q471 294 481 293 L553 286 Q565 286 567 296 L593 622 Q595 630 585 631 L504 635 Q495 635 492 626Z" fill="url(#g3)"/>
+<path d="M612 267 Q612 259 622 257 L687 246 Q696 245 699 255 L745 556 Q746 565 736 566 L665 576 Q656 577 654 568Z" fill="url(#g4)"/>
+<path d="M751 234 Q752 224 763 222 L817 210 Q825 209 830 217 L895 462 Q897 470 887 473 L831 486 Q822 488 819 479Z" fill="url(#g5)"/>
+</svg>

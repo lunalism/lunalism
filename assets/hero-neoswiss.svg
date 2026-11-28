@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img">
+<title>BYUNGJIN CHOI — LUNALISM / Independent Engineering Portfolio</title>
+<rect width="1200" height="420" fill="#F8FAFC"/>
+<rect x="58" y="45" width="62" height="7" fill="#2563EB"/>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+  <text x="58" y="84" font-size="19" font-weight="700" letter-spacing="4.5" fill="#2563EB">LUNALISM / INDEPENDENT ENGINEERING</text>
+  <text x="1145" y="84" font-size="18" font-weight="700" letter-spacing="2" fill="#64748B" text-anchor="end">PORTFOLIO — 2026</text>
+  <text x="53" y="198" font-size="112" font-weight="850" letter-spacing="-6.5" fill="#17212F">BYUNGJIN</text>
+  <text x="53" y="314" font-size="112" font-weight="850" letter-spacing="-6.5" fill="#17212F">CHOI<tspan fill="#2563EB">.</tspan></text>
+  <text x="774" y="192" font-size="28" font-weight="650" fill="#17212F">IT INFRASTRUCTURE</text>
+  <text x="774" y="236" font-size="28" font-weight="650" fill="#17212F">PRODUCT ENGINEERING</text>
+  <text x="774" y="280" font-size="28" font-weight="650" fill="#17212F">iOS / macOS</text>
+  <path d="M58 356 H1144" stroke="#CCD6E2" stroke-width="2"/>
+  <text x="58" y="390" font-size="17" letter-spacing="2.3" font-weight="700" fill="#64748B">BUILD USEFUL THINGS. KEEP THE COMPLEXITY UNDERNEATH.</text>
+  <text x="1144" y="390" text-anchor="end" font-size="17" font-weight="700" fill="#2563EB">01 — 04</text>
+</g>
+</svg>

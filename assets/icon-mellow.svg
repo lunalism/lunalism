@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+ <linearGradient id="outer" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fbfbfb"/><stop offset="1" stop-color="#f2f1ef"/></linearGradient>
+ <linearGradient id="body" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5eee6"/><stop offset=".52" stop-color="#e8dfd7"/><stop offset="1" stop-color="#dcd0c6"/></linearGradient>
+ <radialGradient id="bezel"><stop stop-color="#111828"/><stop offset=".72" stop-color="#333743"/><stop offset="1" stop-color="#1e222e"/></radialGradient>
+ <radialGradient id="glass" cx="47%" cy="42%" r="64%"><stop stop-color="#00bfff"/><stop offset=".25" stop-color="#168de6"/><stop offset=".53" stop-color="#1369ac"/><stop offset=".82" stop-color="#102c47"/><stop offset="1" stop-color="#060e20"/></radialGradient>
+ <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="22"/></filter>
+</defs>
+<rect x="25" y="25" width="974" height="974" rx="236" fill="url(#outer)" stroke="#e0e0e0" stroke-width="6"/>
+<rect x="199" y="191" width="650" height="658" rx="129" fill="#999188" opacity=".17" filter="url(#shadow)"/>
+<rect x="174" y="168" width="671" height="681" rx="135" fill="url(#body)"/>
+<rect x="174" y="310" width="10" height="350" rx="5" fill="#f59c49"/>
+<circle cx="772" cy="261" r="25" fill="#ffc178"/><circle cx="770" cy="257" r="15" fill="#f6a155"/>
+<circle cx="510" cy="514" r="289" fill="#ffffff" opacity=".35" filter="url(#shadow)"/>
+<circle cx="512" cy="512" r="281" fill="#fafafa"/>
+<circle cx="512" cy="512" r="250" fill="url(#bezel)" stroke="#626570" stroke-width="5"/>
+<circle cx="512" cy="512" r="185" fill="#101726"/>
+<circle cx="512" cy="512" r="111" fill="url(#glass)" stroke="#101e37" stroke-width="22"/>
+<circle cx="512" cy="512" r="58" fill="#0086c7"/>
+<circle cx="505" cy="502" r="23" fill="#002e54" opacity=".9"/>
+<ellipse cx="467" cy="466" rx="45" ry="22" transform="rotate(-32 467 466)" fill="#ffffff" opacity=".62"/>
+<circle cx="562" cy="555" r="12" fill="#c0fbff" opacity=".77"/>
+</svg>
