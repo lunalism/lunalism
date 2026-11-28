@@ -1,105 +1,98 @@
 <div align="center">
 
-<img src="./assets/hero-neoswiss.svg" width="100%" alt="BYUNGJIN CHOI — lunalism, IT Infrastructure and Product Engineering" />
+<img src="./assets/hero-japanese-minimal.svg" width="100%" alt="lunalism — Byungjin Choi. Japanese minimalist design with cherry blossoms and misty mountains." />
 
-**[LinkedIn](https://www.linkedin.com/in/byungjinchoi/)** &nbsp;&nbsp;/&nbsp;&nbsp; **[GitHub](https://github.com/lunalism)**
+<br>
 
-**[Naver Blog](https://blog.naver.com/chrisholic_)** &nbsp;&nbsp;/&nbsp;&nbsp; **[YouTube · ONTHE](https://www.youtube.com/@onthe_song)**
+**[LinkedIn](https://www.linkedin.com/in/byungjinchoi/)** &nbsp; / &nbsp; **[GitHub](https://github.com/lunalism)**
+
+**[Naver Blog](https://blog.naver.com/chrisholic_)** &nbsp; / &nbsp; **[YouTube · ONTHE](https://www.youtube.com/@onthe_song)**
 
 </div>
 
----
+<br>
 
-<sub>01 / SELECTED WORK</sub>
-
-# Products, not just prototypes.
-
-I work across **IT infrastructure and product engineering**, building reliable systems and thoughtful software for everyday life. My projects span iPhone experiences, macOS creative tools, and practical open-source data services.
-
-### 01 — [Mellow](https://github.com/lunalism/Mellow)
-
-<a href="https://github.com/lunalism/Mellow"><img src="./assets/icon-mellow.svg" width="94" align="left" alt="Mellow blue-lens camera icon" /></a>
-
-**iPhone / Mini Vlog Camera**
-
-An iPhone-first mini-vlog experience for capturing short moments, arranging clips, and exporting simple, personal videos.
-
-<sub>SWIFT &nbsp;·&nbsp; SWIFTUI &nbsp;·&nbsp; AVFOUNDATION &nbsp;·&nbsp; iOS 18+</sub>
-
-&nbsp; [Explore Mellow →](https://github.com/lunalism/Mellow)
-
-<br clear="left"/>
+### 01 / PROJECTS
 
 ---
 
-### 02 — [TSUGINO](https://github.com/lunalism/TSUGINO)
+<table>
+<tr>
+<td width="50%" valign="middle">
 
-<a href="https://github.com/lunalism/TSUGINO"><img src="./assets/icon-tsugino.webp" width="94" align="left" alt="TSUGINO blue Japanese night station pixel-art icon" /></a>
+<a href="https://github.com/lunalism/Mellow"><img src="./assets/icon-mellow.svg" alt="Mellow camera lens icon" width="84" align="left" /></a>
 
-**iPhone / Railway Journey Companion**
+**01 / [Mellow](https://github.com/lunalism/Mellow)**
 
-A calmer way to follow Japanese rail journeys. Designed to keep the next stop and transfer information glanceable through Dynamic Island and Lock Screen Live Activities.
+<sub>iPhone · Mini Vlog Camera</sub>
 
-<sub>JAPAN RAIL &nbsp;·&nbsp; SWIFT &nbsp;·&nbsp; LIVE ACTIVITIES &nbsp;·&nbsp; IN DEVELOPMENT</sub>
+<sub>Record small moments, edit lightly, and tell a story.</sub>
 
-&nbsp; [Explore TSUGINO →](https://github.com/lunalism/TSUGINO)
+</td>
+<td width="50%" valign="middle">
 
-<br clear="left"/>
+<a href="https://github.com/lunalism/TSUGINO"><img src="./assets/icon-tsugino.webp" alt="TSUGINO Japanese station at night pixel-art icon" width="84" align="left" /></a>
 
----
+**02 / [TSUGINO](https://github.com/lunalism/TSUGINO)**
 
-### 03 — [ON-THE-FRAME](https://github.com/lunalism/ON-THE-FRAME)
+<sub>iPhone · Railway Journey Companion</sub>
 
-<a href="https://github.com/lunalism/ON-THE-FRAME"><img src="./assets/icon-on-the-frame.svg" width="94" align="left" alt="ON-THE-FRAME black icon with five angled bars" /></a>
+<sub>In-trip station and transfer guidance, designed for a glance.</sub>
 
-**macOS / Music Visual Editor**
+</td>
+</tr>
+<tr>
+<td width="50%" valign="middle">
 
-A music-first editor for turning audio, video, images, subtitles, and sound-reactive visuals into finished video. Multitrack editing is implemented; Spectrum export and advanced composition features are still under development.
+<a href="https://github.com/lunalism/ON-THE-FRAME"><img src="./assets/icon-on-the-frame.svg" alt="ON-THE-FRAME black icon with five angled white to gray bars" width="84" align="left" /></a>
 
-<sub>macOS &nbsp;·&nbsp; SWIFT &nbsp;·&nbsp; TIMELINE &nbsp;·&nbsp; AUDIO SPECTRUM</sub>
+**03 / [ON-THE-FRAME](https://github.com/lunalism/ON-THE-FRAME)**
 
-&nbsp; [Explore ON-THE-FRAME →](https://github.com/lunalism/ON-THE-FRAME)
+<sub>macOS · Music Visual Editor</sub>
 
-<br clear="left"/>
+<sub>Music-first timeline editing and audio-reactive visuals. In development.</sub>
 
----
+</td>
+<td width="50%" valign="middle">
 
-### 04 — [holidays](https://github.com/lunalism/holidays)
+<a href="https://github.com/lunalism/holidays"><img src="./assets/icon-holidays.svg" alt="holidays blue calendar icon" width="84" align="left" /></a>
 
-<a href="https://holidays.lunalism.com"><img src="./assets/icon-holidays.svg" width="94" align="left" alt="holidays blue calendar icon" /></a>
+**04 / [holidays](https://github.com/lunalism/holidays)**
 
-**Open Source / Public-Holiday Calendar Feeds**
+<sub>Open Source · Public-Holiday Calendar Feeds</sub>
 
-Source-aware and auditable iCalendar subscriptions for South Korea, Japan, and Germany, including German state feeds and KR/JP comparisons.
+<sub>Auditable iCalendar feeds for Korea, Japan and Germany.</sub>
 
-<sub>OPEN SOURCE &nbsp;·&nbsp; iCALENDAR &nbsp;·&nbsp; AUTOMATION &nbsp;·&nbsp; KR / JP / DE</sub>
+</td>
+</tr>
+</table>
 
-&nbsp; [View calendar feeds →](https://holidays.lunalism.com) &nbsp; / &nbsp; [Source →](https://github.com/lunalism/holidays)
+<br>
 
-<br clear="left"/>
-
----
-
-<sub>02 / PRACTICE</sub>
-
-## Infrastructure-minded. Product-driven.
-
-**ENGINEERING** &nbsp; Swift · SwiftUI · AVFoundation · TypeScript · React · Next.js · Supabase
-
-**SYSTEMS** &nbsp; IT Infrastructure · Networking · Operations · Automation · GitHub Actions
-
-**WORKBENCH** &nbsp; Xcode · Cursor · VS Code · iTerm2
-
----
-
-<sub>03 / SMALL EXPERIMENTS</sub>
-
-[Weather](https://github.com/lunalism/Weather) &nbsp; / &nbsp; [timekeeping](https://github.com/lunalism/timekeeping) &nbsp; / &nbsp; [noise](https://github.com/lunalism/noise) &nbsp; / &nbsp; [haileelog](https://github.com/lunalism/haileelog)
+### 02 / PRACTICE & TOOLS
 
 ---
 
 <div align="center">
 
-<sub>**LUNALISM** &nbsp; / &nbsp; RELIABLE SYSTEMS &nbsp; · &nbsp; USEFUL PRODUCTS &nbsp; · &nbsp; CONTINUOUS LEARNING</sub>
+<sub>Swift &nbsp; · &nbsp; SwiftUI &nbsp; · &nbsp; AVFoundation &nbsp; · &nbsp; ActivityKit &nbsp; · &nbsp; WidgetKit &nbsp; · &nbsp; TypeScript &nbsp; · &nbsp; React &nbsp; · &nbsp; Next.js</sub>
+
+<sub>Supabase &nbsp; · &nbsp; GitHub Actions &nbsp; · &nbsp; Xcode &nbsp; · &nbsp; Cursor &nbsp; · &nbsp; Networking &nbsp; · &nbsp; Automation</sub>
+
+</div>
+
+<br>
+
+### 03 / SMALL PROJECTS
+
+---
+
+<div align="center">
+
+[Weather](https://github.com/lunalism/Weather) &nbsp; / &nbsp; [timekeeping](https://github.com/lunalism/timekeeping) &nbsp; / &nbsp; [noise](https://github.com/lunalism/noise) &nbsp; / &nbsp; [haileelog](https://github.com/lunalism/haileelog)
+
+<br>
+
+<sub>lunalism &nbsp; — &nbsp; Useful software. Reliable systems. Thoughtfully made.</sub>
 
 </div>
