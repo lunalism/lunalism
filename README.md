@@ -24,17 +24,17 @@
 
 I work across **IT infrastructure, operations, and product engineering** — from dependable systems behind the scenes to small products people can simply enjoy using.
 
-Right now, most of my personal work sits around **iOS, automation, data, and practical everyday tools**.
+Right now, I’m building across **iOS and macOS** — from railway journey guidance and everyday video capture to a music-first visual editor. I also work on **automation, infrastructure, and practical data tools**.
 
 </td>
 <td width="35%" valign="top">
 
 **FOCUS**
 
-`iOS` · `SwiftUI`  \
+`iOS` · `macOS` · `SwiftUI`  \
+`Audio / Video` · `AVFoundation`  \
 `Infrastructure` · `Networking`  \
-`Automation` · `Product`  \
-`Open Data` · `UX`
+`Automation` · `Product` · `UX`
 
 </td>
 </tr>
@@ -78,6 +78,22 @@ Right now, most of my personal work sits around **iOS, automation, data, and pra
 <tr>
 <td colspan="2" valign="top">
 
+<img src="https://raw.githubusercontent.com/lunalism/ON-THE-FRAME/main/app/OnTheFrame/Assets.xcassets/AppIcon.appiconset/icon_256.png" width="86" align="left" alt="ON-THE-FRAME macOS app icon" />
+
+### &nbsp;[ON-THE-FRAME](https://github.com/lunalism/ON-THE-FRAME) · **IN DEVELOPMENT**
+
+&nbsp;**A music-first visual editor for macOS.**  
+&nbsp;Build music-driven videos on a multitrack timeline with clip editing, subtitles, preview, and video export. Audio-reactive Spectrum visuals are under active development.
+
+&nbsp;`macOS` · `Swift` · `Timeline Editing` · `Audio Spectrum`
+
+<br clear="left">
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
 ### 📅 [holidays](https://github.com/lunalism/holidays)
 
 **Auditable public-holiday calendar feeds for South Korea, Japan, and Germany.**  
@@ -97,6 +113,8 @@ Rule- and source-aware iCalendar feeds with automated generation, regional calen
 
 <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift" />
 <img src="https://img.shields.io/badge/SwiftUI-0D96F6?style=flat-square&logo=swift&logoColor=white" alt="SwiftUI" />
+<img src="https://img.shields.io/badge/macOS-24292F?style=flat-square&logo=apple&logoColor=white" alt="macOS" />
+<img src="https://img.shields.io/badge/AVFoundation-337EEC?style=flat-square&logo=apple&logoColor=white" alt="AVFoundation" />
 <img src="https://img.shields.io/badge/ActivityKit-1677FF?style=flat-square&logo=apple&logoColor=white" alt="ActivityKit" />
 <img src="https://img.shields.io/badge/WidgetKit-1677FF?style=flat-square&logo=apple&logoColor=white" alt="WidgetKit" />
 <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
