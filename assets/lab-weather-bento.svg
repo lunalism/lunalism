@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230" role="img" aria-label="Weather - RaceWeather circuit weather display">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eaf5ff"/><stop offset="1" stop-color="#d8edff"/></linearGradient></defs>
+<rect x="1" y="1" width="998" height="228" rx="27" fill="url(#bg)" stroke="#dce5f0" stroke-width="2"/>
+<circle cx="960" cy="-14" r="154" fill="#ffffff" opacity=".25"/>
+
+<text x="39" y="50" font-size="18" font-weight="720" fill="#7790ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" letter-spacing="2">01 / LAB PROJECT</text>
+<text x="38" y="106" font-size="47" font-weight="780" fill="#19283b" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" >Weather</text>
+<text x="40" y="148" font-size="23" font-weight="590" fill="#63758a" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" >Circuit weather · Satellite display</text>
+<text x="40" y="187" font-size="20" font-weight="480" fill="#77879a" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" >Live forecast and track conditions</text>
+<text x="955" y="193" font-size="36" font-weight="750" fill="#728ba6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" text-anchor="end">↗</text>
+<g transform="translate(760 25)">
+<circle cx="105" cy="90" r="82" fill="#ffffff" opacity=".74" stroke="#b7cfe8" stroke-width="4"/>
+<circle cx="105" cy="90" r="55" fill="none" stroke="#aac5e5" stroke-width="4"/>
+<circle cx="105" cy="90" r="28" fill="none" stroke="#9ec1e5" stroke-width="3"/>
+<path d="M105 90 l60 -52" stroke="#4595db" stroke-width="9" stroke-linecap="round"/>
+<path d="M105 8 v164 M23 90 h164" stroke="#c7dbee" stroke-width="3"/>
+<circle cx="151" cy="52" r="10" fill="#f49b69"/><circle cx="78" cy="120" r="9" fill="#468acb"/>
+</g></svg>

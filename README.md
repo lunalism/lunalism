@@ -27,25 +27,35 @@
 
 ## <sub>02 / ENGINEERING</sub> Toolbox
 
+<sub>Two sides of my work: thoughtful native products and dependable infrastructure.</sub>
+
 <div align="center">
 
-![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
-![SwiftUI](https://img.shields.io/badge/SwiftUI-0D96F6?style=flat-square&logo=swift&logoColor=white)
-![AVFoundation](https://img.shields.io/badge/AVFoundation-64748B?style=flat-square&logo=apple&logoColor=white)
-![ActivityKit](https://img.shields.io/badge/ActivityKit-7C3AED?style=flat-square&logo=apple&logoColor=white)
-![WidgetKit](https://img.shields.io/badge/WidgetKit-7C3AED?style=flat-square&logo=apple&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=nextdotjs&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=flat-square&logo=xcode&logoColor=white)
-![Cursor](https://img.shields.io/badge/Cursor-111827?style=flat-square&logo=cursor&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+<img src="./assets/toolbox-app-bento.svg" width="49%" alt="App and Creative — Swift, SwiftUI, AVFoundation, ActivityKit, WidgetKit, Xcode." />
+<img src="./assets/toolbox-systems-bento.svg" width="49%" alt="Systems and Web — TypeScript, React, Next.js, Supabase and GitHub Actions." />
 
 </div>
 
 ## <sub>03 / EXPERIMENTS</sub> More from the Lab
 
-[Weather](https://github.com/lunalism/Weather) · [timekeeping](https://github.com/lunalism/timekeeping) · [noise](https://github.com/lunalism/noise) · [haileelog](https://github.com/lunalism/haileelog)
+<sub>Smaller things I build, try, and learn from — ranging from race-weekend displays to browser experiments.</sub>
 
-<sub>Reliable systems. Useful products. Continuous learning.</sub>
+<div align="center">
+
+<a href="https://github.com/lunalism/Weather"><img src="./assets/lab-weather-bento.svg" width="49%" alt="Weather — RaceWeather circuit weather and satellite display project." /></a>
+<a href="https://github.com/lunalism/timekeeping"><img src="./assets/lab-timekeeping-bento.svg" width="49%" alt="timekeeping — race weekend NOW and NEXT event display." /></a>
+
+<a href="https://github.com/lunalism/noise"><img src="./assets/lab-noise-bento.svg" width="49%" alt="noise / dBmeter — browser audio level dashboard with live waveform." /></a>
+<a href="https://github.com/lunalism/haileelog"><img src="./assets/lab-haileelog-bento.svg" width="49%" alt="haileelog — profile README archive." /></a>
+
+</div>
+
+<sub>Cards are design illustrations, not verified application screenshots.</sub>
+
+---
+
+<div align="center">
+
+<sub>**LUNALISM** &nbsp; · &nbsp; Reliable systems &nbsp; / &nbsp; Useful products &nbsp; / &nbsp; Continuous learning</sub>
+
+</div>
