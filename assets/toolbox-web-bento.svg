@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230" role="img" aria-label="Web and Data - TypeScript React Next.js Supabase">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#edf9f7"/><stop offset="1" stop-color="#dff4ef"/></linearGradient></defs>
+<rect x="1" y="1" width="998" height="228" rx="27" fill="url(#bg)" stroke="#dce5f0" stroke-width="2"/>
+<circle cx="968" cy="-28" r="146" fill="#ffffff" opacity=".23"/>
+<circle cx="770" cy="235" r="145" fill="#ffffff" opacity=".18"/>
+
+<text x="39" y="47" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="17" font-weight="720" fill="#6daea3" letter-spacing="2">03 / ENGINEERING</text>
+<text x="38" y="103" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="46" font-weight="780" fill="#19283b" >Web &amp; Data</text>
+<text x="40" y="145" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="24" font-weight="550" fill="#5e7083" >Interfaces backed by useful data</text>
+<text x="41" y="180" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="20" font-weight="670" fill="#536d8a" >TypeScript · React · Next.js</text>
+<text x="41" y="207" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="20" font-weight="600" fill="#6f8298" >Supabase · APIs</text>
+
+<g transform="translate(722 37)">
+<rect x="0" y="9" width="251" height="165" rx="17" fill="#ffffff" stroke="#94cec1" stroke-width="5"/>
+<path d="M0 24 Q0 9 17 9 H234 Q251 9 251 24 V45 H0Z" fill="#afdfe0"/>
+<circle cx="25" cy="28" r="5" fill="#ffffff"/><circle cx="43" cy="28" r="5" fill="#ffffff"/><circle cx="61" cy="28" r="5" fill="#ffffff"/>
+<path d="M23 128 L57 105 L93 119 L132 79 L168 91 L211 62" fill="none" stroke="#36a7b6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 147 H222" stroke="#c4e0df" stroke-width="3"/>
+<rect x="25" y="57" width="81" height="9" rx="5" fill="#d9ecee"/>
+<rect x="25" y="73" width="55" height="9" rx="5" fill="#d9ecee"/>
+</g>
+<g transform="translate(706 150)">
+<ellipse cx="55" cy="15" rx="53" ry="13" fill="#5bb9a9"/>
+<path d="M2 15 V54 Q2 69 55 69 Q108 69 108 54 V15" fill="#76cdbd"/>
+<ellipse cx="55" cy="54" rx="53" ry="13" fill="#76cdbd" stroke="#4aa89a" stroke-width="3"/>
+<ellipse cx="55" cy="15" rx="53" ry="13" fill="#8bdcca"/>
+</g></svg>

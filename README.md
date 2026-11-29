@@ -27,12 +27,15 @@
 
 ## <sub>02 / ENGINEERING</sub> Toolbox
 
-<sub>Two sides of my work: thoughtful native products and dependable infrastructure.</sub>
+<sub>Four connected disciplines behind my projects — native apps, creative media, web products, and reliable infrastructure.</sub>
 
 <div align="center">
 
-<img src="./assets/toolbox-app-bento.svg" width="49%" alt="App and Creative — Swift, SwiftUI, AVFoundation, ActivityKit, WidgetKit, Xcode." />
-<img src="./assets/toolbox-systems-bento.svg" width="49%" alt="Systems and Web — TypeScript, React, Next.js, Supabase and GitHub Actions." />
+<img src="./assets/toolbox-native-bento.svg" width="49%" alt="Native Apps — Swift, SwiftUI, ActivityKit, WidgetKit, Xcode." />
+<img src="./assets/toolbox-media-bento.svg" width="49%" alt="Audio and Visuals — AVFoundation, Audio Spectrum, timeline editing and preview." />
+
+<img src="./assets/toolbox-web-bento.svg" width="49%" alt="Web and Data — TypeScript, React, Next.js, Supabase and APIs." />
+<img src="./assets/toolbox-infrastructure-bento.svg" width="49%" alt="Infrastructure — networking, monitoring, automation and GitHub Actions." />
 
 </div>
 
