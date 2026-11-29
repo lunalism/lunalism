@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" role="img">
+<title>Design for the moment — 01 / NATIVE EXPERIENCES</title>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eef7ff"/><stop offset="1" stop-color="#dfefff"/></linearGradient>
+ <clipPath id="clip"><rect x="1" y="1" width="998" height="398" rx="28"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+ <rect x="1" y="1" width="998" height="398" rx="28" fill="url(#bg)"/>
+ <circle cx="925" cy="38" r="145" fill="#ffffff" opacity=".24"/>
+ <circle cx="772" cy="377" r="145" fill="#ffffff" opacity=".18"/>
+ <text x="46" y="56" font-family="Arial,'Helvetica Neue',sans-serif" font-size="21" font-weight="760" fill="#638ebf" letter-spacing="2">01 / NATIVE EXPERIENCES</text>
+ <text x="46" y="127" font-family="Arial,'Helvetica Neue',sans-serif" font-size="52" font-weight="780" fill="#19283b" >Design for the moment</text>
+ <text x="47" y="183" font-family="Arial,'Helvetica Neue',sans-serif" font-size="26" font-weight="570" fill="#52657a" >Camera journeys and glanceable UI.</text>
+ <text x="47" y="219" font-family="Arial,'Helvetica Neue',sans-serif" font-size="25" font-weight="480" fill="#52657a" >Simple workflows on iPhone.</text>
+ <path d="M47 253 H671" stroke="#cbd6e0" stroke-width="2"/>
+ <text x="47" y="290" font-family="Arial,'Helvetica Neue',sans-serif" font-size="19.4" font-weight="750" fill="#638ebf" >APPLIED IN</text>
+ <text x="165" y="290" font-family="Arial,'Helvetica Neue',sans-serif" font-size="23" font-weight="650" fill="#345170" >Mellow · TSUGINO</text>
+ <rect x="46" y="326" width="101.5" height="43" rx="15" fill="#ffffff" opacity=".83" stroke="#dce8ef" stroke-width="1.5"/>
+  <text x="63" y="353" font-family="Arial,'Helvetica Neue',sans-serif" font-size="18.4" font-weight="660" fill="#4d637c" >Swift</text><rect x="157.5" y="326" width="128.10000000000002" height="43" rx="15" fill="#ffffff" opacity=".83" stroke="#dce8ef" stroke-width="1.5"/>
+  <text x="174.5" y="353" font-family="Arial,'Helvetica Neue',sans-serif" font-size="18.4" font-weight="660" fill="#4d637c" >SwiftUI</text><rect x="295.6" y="326" width="180" height="43" rx="15" fill="#ffffff" opacity=".83" stroke="#dce8ef" stroke-width="1.5"/>
+  <text x="312.6" y="353" font-family="Arial,'Helvetica Neue',sans-serif" font-size="18.4" font-weight="660" fill="#4d637c" >ActivityKit</text><rect x="485.6" y="326" width="154.7" height="43" rx="15" fill="#ffffff" opacity=".83" stroke="#dce8ef" stroke-width="1.5"/>
+  <text x="502.6" y="353" font-family="Arial,'Helvetica Neue',sans-serif" font-size="18.4" font-weight="660" fill="#4d637c" >WidgetKit</text>
+ <g transform="translate(770 48) rotate(8 93 137)">
+ <rect x="4" y="3" width="198" height="293" rx="39" fill="#335b84" opacity=".21"/>
+ <rect x="0" y="0" width="190" height="290" rx="38" fill="#293d5f" stroke="#7aa3d7" stroke-width="7"/>
+ <rect x="12" y="12" width="166" height="265" rx="28" fill="#f7fbff"/>
+ <rect x="60" y="18" width="75" height="23" rx="12" fill="#1f344f"/>
+ <rect x="24" y="60" width="142" height="97" rx="18" fill="#c7e6ff"/>
+ <circle cx="95" cy="108" r="35" fill="#76b4ef"/><circle cx="95" cy="108" r="16" fill="#2779b6"/>
+ <rect x="25" y="177" width="134" height="13" rx="7" fill="#9dbce5"/>
+ <rect x="25" y="202" width="108" height="13" rx="7" fill="#c8d9ed"/>
+ <rect x="25" y="228" width="127" height="13" rx="7" fill="#c8d9ed"/>
+ </g><rect x="734" y="248" width="123" height="80" rx="17" fill="#fdfefe" stroke="#a6c8e6" stroke-width="5"/>
+ <circle cx="762" cy="271" r="11" fill="#4ca7ed"/><path d="M752 302 h84" stroke="#bcd3e9" stroke-width="6" stroke-linecap="round"/>
+ <path d="M752 318 h54" stroke="#bcd3e9" stroke-width="6" stroke-linecap="round"/>
+ </g>
+ <rect x="1" y="1" width="998" height="398" rx="28" fill="none" stroke="#dce5f0" stroke-width="2"/>
+</svg>

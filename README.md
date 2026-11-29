@@ -25,17 +25,25 @@
 
 <sub>Product interface illustrations are conceptual and do not represent verified screenshots or released functionality.</sub>
 
-## <sub>02 / ENGINEERING</sub> Toolbox
+## <sub>02 / ENGINEERING</sub> Behind the Build
 
-<sub>Four connected disciplines behind my projects — native apps, creative media, web products, and reliable infrastructure.</sub>
+<sub>More than a technology list — the problems I work on, the systems behind them, and the approach I take.</sub>
 
 <div align="center">
 
-<img src="./assets/toolbox-native-bento.svg" width="49%" alt="Native Apps — Swift, SwiftUI, ActivityKit, WidgetKit, Xcode." />
-<img src="./assets/toolbox-media-bento.svg" width="49%" alt="Audio and Visuals — AVFoundation, Audio Spectrum, timeline editing and preview." />
+<img src="./assets/engineering-native-detailed.svg" width="49%" alt="Native Experiences — Swift, SwiftUI, ActivityKit, WidgetKit. Mellow and TSUGINO." />
+<img src="./assets/engineering-media-detailed.svg" width="49%" alt="Media Engineering — AVFoundation, timeline editing, preview, export and Spectrum. ON-THE-FRAME and Mellow." />
 
-<img src="./assets/toolbox-web-bento.svg" width="49%" alt="Web and Data — TypeScript, React, Next.js, Supabase and APIs." />
-<img src="./assets/toolbox-infrastructure-bento.svg" width="49%" alt="Infrastructure — networking, monitoring, automation and GitHub Actions." />
+<img src="./assets/engineering-web-detailed.svg" width="49%" alt="Web and Data — TypeScript, React, iCalendar and APIs. holidays and RaceWeather." />
+<img src="./assets/engineering-infra-detailed.svg" width="49%" alt="Infrastructure — networking, monitoring, automation and race-weekend operations. timekeeping and Weather." />
+
+</div>
+
+<sub>**Engineering notes:** Native UX that stays out of the way; audio/video features built around repeatable workflows; source-aware information; and operational tools designed to be understandable under pressure.</sub>
+
+<div align="center">
+
+<img src="./assets/engineering-approach.svg" width="100%" alt="Engineering principles: clarity, verification and reliability." />
 
 </div>
 

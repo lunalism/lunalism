@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" role="img">
+<title>Reliable by design — 04 / INFRASTRUCTURE</title>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff7ef"/><stop offset="1" stop-color="#ffe9dc"/></linearGradient>
+ <clipPath id="clip"><rect x="1" y="1" width="998" height="398" rx="28"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+ <rect x="1" y="1" width="998" height="398" rx="28" fill="url(#bg)"/>
+ <circle cx="925" cy="38" r="145" fill="#ffffff" opacity=".24"/>
+ <circle cx="772" cy="377" r="145" fill="#ffffff" opacity=".18"/>
+ <text x="46" y="56" font-family="Arial,'Helvetica Neue',sans-serif" font-size="21" font-weight="760" fill="#b98765" letter-spacing="2">04 / INFRASTRUCTURE</text>
+ <text x="46" y="127" font-family="Arial,'Helvetica Neue',sans-serif" font-size="52" font-weight="780" fill="#19283b" >Reliable by design</text>
+ <text x="47" y="183" font-family="Arial,'Helvetica Neue',sans-serif" font-size="26" font-weight="570" fill="#52657a" >Event displays and practical operations.</text>
+ <text x="47" y="219" font-family="Arial,'Helvetica Neue',sans-serif" font-size="25" font-weight="480" fill="#52657a" >Networks, monitoring and recovery.</text>
+ <path d="M47 253 H671" stroke="#cbd6e0" stroke-width="2"/>
+ <text x="47" y="290" font-family="Arial,'Helvetica Neue',sans-serif" font-size="19.4" font-weight="750" fill="#b98765" >APPLIED IN</text>
+ <text x="165" y="290" font-family="Arial,'Helvetica Neue',sans-serif" font-size="23" font-weight="650" fill="#345170" >timekeeping · Weather</text>
+ <rect x="46" y="326" width="168" height="43" rx="15" fill="#ffffff" opacity=".83" stroke="#dce8ef" stroke-width="1.5"/>
+  <text x="63" y="353" font-family="Arial,'Helvetica Neue',sans-serif" font-size="18.4" font-weight="660" fill="#4d637c" >Networking</text><rect x="224" y="326" width="168" height="43" rx="15" fill="#ffffff" opacity=".83" stroke="#dce8ef" stroke-width="1.5"/>
+  <text x="241" y="353" font-family="Arial,'Helvetica Neue',sans-serif" font-size="18.4" font-weight="660" fill="#4d637c" >Monitoring</text><rect x="402" y="326" width="168" height="43" rx="15" fill="#ffffff" opacity=".83" stroke="#dce8ef" stroke-width="1.5"/>
+  <text x="419" y="353" font-family="Arial,'Helvetica Neue',sans-serif" font-size="18.4" font-weight="660" fill="#4d637c" >Automation</text>
+ <g transform="translate(772 47)">
+ <rect x="0" y="0" width="168" height="268" rx="23" fill="#283e5b" stroke="#90aecb" stroke-width="7"/>
+ <g><rect x="15" y="23" width="138" height="31" rx="7" fill="#455c7a"/>
+ <circle cx="34" cy="39" r="7" fill="#8ce0d0"/>
+ <path d="M58 39 h73" stroke="#8098b4" stroke-width="6" stroke-linecap="round"/></g><g><rect x="15" y="66" width="138" height="31" rx="7" fill="#455c7a"/>
+ <circle cx="34" cy="82" r="7" fill="#f5c68c"/>
+ <path d="M58 82 h73" stroke="#8098b4" stroke-width="6" stroke-linecap="round"/></g><g><rect x="15" y="109" width="138" height="31" rx="7" fill="#455c7a"/>
+ <circle cx="34" cy="125" r="7" fill="#8ce0d0"/>
+ <path d="M58 125 h73" stroke="#8098b4" stroke-width="6" stroke-linecap="round"/></g><g><rect x="15" y="152" width="138" height="31" rx="7" fill="#455c7a"/>
+ <circle cx="34" cy="168" r="7" fill="#f5c68c"/>
+ <path d="M58 168 h73" stroke="#8098b4" stroke-width="6" stroke-linecap="round"/></g><g><rect x="15" y="195" width="138" height="31" rx="7" fill="#455c7a"/>
+ <circle cx="34" cy="211" r="7" fill="#8ce0d0"/>
+ <path d="M58 211 h73" stroke="#8098b4" stroke-width="6" stroke-linecap="round"/></g>
+ </g><g transform="translate(722 222)">
+ <circle cx="22" cy="22" r="21" fill="#ffffff" stroke="#88add5" stroke-width="5"/>
+ <path d="M22 22 h58 l25 -39" stroke="#7fa3c9" stroke-width="5" fill="none"/>
+ <circle cx="81" cy="22" r="11" fill="#ffffff" stroke="#88add5" stroke-width="5"/>
+ <circle cx="105" cy="-17" r="10" fill="#ffffff" stroke="#88add5" stroke-width="5"/>
+ </g>
+ </g>
+ <rect x="1" y="1" width="998" height="398" rx="28" fill="none" stroke="#dce5f0" stroke-width="2"/>
+</svg>

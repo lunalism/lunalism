@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" role="img">
+<title>Picture meets sound — 02 / MEDIA ENGINEERING</title>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5f1ff"/><stop offset="1" stop-color="#e6deff"/></linearGradient>
+ <clipPath id="clip"><rect x="1" y="1" width="998" height="398" rx="28"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+ <rect x="1" y="1" width="998" height="398" rx="28" fill="url(#bg)"/>
+ <circle cx="925" cy="38" r="145" fill="#ffffff" opacity=".24"/>
+ <circle cx="772" cy="377" r="145" fill="#ffffff" opacity=".18"/>
+ <text x="46" y="56" font-family="Arial,'Helvetica Neue',sans-serif" font-size="21" font-weight="760" fill="#8a75b9" letter-spacing="2">02 / MEDIA ENGINEERING</text>
+ <text x="46" y="127" font-family="Arial,'Helvetica Neue',sans-serif" font-size="52" font-weight="780" fill="#19283b" >Picture meets sound</text>
+ <text x="47" y="183" font-family="Arial,'Helvetica Neue',sans-serif" font-size="26" font-weight="570" fill="#52657a" >Trim, arrange, preview and export.</text>
+ <text x="47" y="219" font-family="Arial,'Helvetica Neue',sans-serif" font-size="25" font-weight="480" fill="#52657a" >Spectrum rendering is in development.</text>
+ <path d="M47 253 H671" stroke="#cbd6e0" stroke-width="2"/>
+ <text x="47" y="290" font-family="Arial,'Helvetica Neue',sans-serif" font-size="19.4" font-weight="750" fill="#8a75b9" >APPLIED IN</text>
+ <text x="165" y="290" font-family="Arial,'Helvetica Neue',sans-serif" font-size="23" font-weight="650" fill="#345170" >ON-THE-FRAME · Mellow</text>
+ <rect x="46" y="326" width="180" height="43" rx="15" fill="#ffffff" opacity=".83" stroke="#dce8ef" stroke-width="1.5"/>
+  <text x="63" y="353" font-family="Arial,'Helvetica Neue',sans-serif" font-size="18.4" font-weight="660" fill="#4d637c" >AVFoundation</text><rect x="236" y="326" width="101.5" height="43" rx="15" fill="#ffffff" opacity=".83" stroke="#dce8ef" stroke-width="1.5"/>
+  <text x="253" y="353" font-family="Arial,'Helvetica Neue',sans-serif" font-size="18.4" font-weight="660" fill="#4d637c" >Video</text><rect x="347.5" y="326" width="141.4" height="43" rx="15" fill="#ffffff" opacity=".83" stroke="#dce8ef" stroke-width="1.5"/>
+  <text x="364.5" y="353" font-family="Arial,'Helvetica Neue',sans-serif" font-size="18.4" font-weight="660" fill="#4d637c" >Timeline</text><rect x="498.9" y="326" width="141.4" height="43" rx="15" fill="#ffffff" opacity=".83" stroke="#dce8ef" stroke-width="1.5"/>
+  <text x="515.9" y="353" font-family="Arial,'Helvetica Neue',sans-serif" font-size="18.4" font-weight="660" fill="#4d637c" >Spectrum</text>
+ <g transform="translate(736 58) rotate(-5 115 100)">
+ <rect width="245" height="204" rx="22" fill="#2c2b49" stroke="#7f86b6" stroke-width="6"/>
+ <path d="M0 29 Q0 0 27 0 H218 Q245 0 245 29 V42 H0Z" fill="#4b4a68"/>
+ <circle cx="25" cy="22" r="7" fill="#f28b9a"/><circle cx="48" cy="22" r="7" fill="#ffd28a"/><circle cx="71" cy="22" r="7" fill="#9be3b2"/>
+ <rect x="13" y="53" width="219" height="103" rx="11" fill="#161a2a"/>
+ <rect x="25" y="132" width="9" height="13" rx="3" fill="#72c3fa"/><rect x="38" y="114" width="9" height="31" rx="3" fill="#72c3fa"/><rect x="51" y="98" width="9" height="47" rx="3" fill="#72c3fa"/><rect x="64" y="78" width="9" height="67" rx="3" fill="#72c3fa"/><rect x="77" y="91" width="9" height="54" rx="3" fill="#72c3fa"/><rect x="90" y="53" width="9" height="92" rx="3" fill="#72c3fa"/><rect x="103" y="74" width="9" height="71" rx="3" fill="#72c3fa"/><rect x="116" y="90" width="9" height="55" rx="3" fill="#72c3fa"/><rect x="129" y="105" width="9" height="40" rx="3" fill="#c193ff"/><rect x="142" y="62" width="9" height="83" rx="3" fill="#c193ff"/><rect x="155" y="83" width="9" height="62" rx="3" fill="#c193ff"/><rect x="168" y="94" width="9" height="51" rx="3" fill="#c193ff"/><rect x="181" y="71" width="9" height="74" rx="3" fill="#c193ff"/><rect x="194" y="102" width="9" height="43" rx="3" fill="#c193ff"/><rect x="207" y="119" width="9" height="26" rx="3" fill="#c193ff"/>
+ <path d="M18 169 h206" stroke="#8594c5" stroke-width="4"/>
+ <rect x="19" y="180" width="68" height="9" rx="4" fill="#9c8ad8"/>
+ <rect x="92" y="180" width="67" height="9" rx="4" fill="#616fbe"/>
+ <rect x="164" y="180" width="57" height="9" rx="4" fill="#8273ce"/>
+ <path d="M126 53 v136" stroke="#f8f7ff" stroke-width="3"/><path d="M117 53 l18 0 -9 10Z" fill="#f8f7ff"/>
+ </g><g transform="translate(828 272)"><circle cx="31" cy="31" r="30" fill="#e9e1ff" stroke="#ae9bdf" stroke-width="5"/>
+ <path d="M24 18 L48 31 L24 45Z" fill="#8a6bd4"/></g>
+ </g>
+ <rect x="1" y="1" width="998" height="398" rx="28" fill="none" stroke="#dce5f0" stroke-width="2"/>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" role="img">
+<title>Useful, traceable data — 03 / WEB &amp; DATA</title>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eafaf5"/><stop offset="1" stop-color="#d8f3ee"/></linearGradient>
+ <clipPath id="clip"><rect x="1" y="1" width="998" height="398" rx="28"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+ <rect x="1" y="1" width="998" height="398" rx="28" fill="url(#bg)"/>
+ <circle cx="925" cy="38" r="145" fill="#ffffff" opacity=".24"/>
+ <circle cx="772" cy="377" r="145" fill="#ffffff" opacity=".18"/>
+ <text x="46" y="56" font-family="Arial,'Helvetica Neue',sans-serif" font-size="21" font-weight="760" fill="#5c9c91" letter-spacing="2">03 / WEB &amp; DATA</text>
+ <text x="46" y="127" font-family="Arial,'Helvetica Neue',sans-serif" font-size="52" font-weight="780" fill="#19283b" >Useful, traceable data</text>
+ <text x="47" y="183" font-family="Arial,'Helvetica Neue',sans-serif" font-size="26" font-weight="570" fill="#52657a" >Calendars, data feeds and dashboards.</text>
+ <text x="47" y="219" font-family="Arial,'Helvetica Neue',sans-serif" font-size="25" font-weight="480" fill="#52657a" >Official sources, rules and automation.</text>
+ <path d="M47 253 H671" stroke="#cbd6e0" stroke-width="2"/>
+ <text x="47" y="290" font-family="Arial,'Helvetica Neue',sans-serif" font-size="19.4" font-weight="750" fill="#5c9c91" >APPLIED IN</text>
+ <text x="165" y="290" font-family="Arial,'Helvetica Neue',sans-serif" font-size="23" font-weight="650" fill="#345170" >holidays · RaceWeather</text>
+ <rect x="46" y="326" width="168" height="43" rx="15" fill="#ffffff" opacity=".83" stroke="#dce8ef" stroke-width="1.5"/>
+  <text x="63" y="353" font-family="Arial,'Helvetica Neue',sans-serif" font-size="18.4" font-weight="660" fill="#4d637c" >TypeScript</text><rect x="224" y="326" width="101.5" height="43" rx="15" fill="#ffffff" opacity=".83" stroke="#dce8ef" stroke-width="1.5"/>
+  <text x="241" y="353" font-family="Arial,'Helvetica Neue',sans-serif" font-size="18.4" font-weight="660" fill="#4d637c" >React</text><rect x="335.5" y="326" width="154.7" height="43" rx="15" fill="#ffffff" opacity=".83" stroke="#dce8ef" stroke-width="1.5"/>
+  <text x="352.5" y="353" font-family="Arial,'Helvetica Neue',sans-serif" font-size="18.4" font-weight="660" fill="#4d637c" >iCalendar</text><rect x="500.2" y="326" width="88.2" height="43" rx="15" fill="#ffffff" opacity=".83" stroke="#dce8ef" stroke-width="1.5"/>
+  <text x="517.2" y="353" font-family="Arial,'Helvetica Neue',sans-serif" font-size="18.4" font-weight="660" fill="#4d637c" >APIs</text>
+ <g transform="translate(738 59)">
+ <rect x="0" y="0" width="245" height="205" rx="22" fill="#f9ffff" stroke="#9ad7d0" stroke-width="6"/>
+ <path d="M0 29 Q0 0 26 0 H219 Q245 0 245 29 V44 H0Z" fill="#b5e4df"/>
+ <circle cx="25" cy="24" r="7" fill="#ffffff"/><circle cx="47" cy="24" r="7" fill="#ffffff"/><circle cx="69" cy="24" r="7" fill="#ffffff"/>
+ <path d="M22 164 h200 M22 74 h85" stroke="#cce8e8" stroke-width="7" stroke-linecap="round"/>
+ <path d="M23 144 L69 125 L99 137 L139 91 L171 111 L219 69" fill="none" stroke="#4bb7a8" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+ <circle cx="139" cy="91" r="7" fill="#338f8a"/>
+ </g><g transform="translate(717 268)">
+ <ellipse cx="53" cy="14" rx="52" ry="13" fill="#66c6b8"/>
+ <path d="M1 14 V53 Q1 70 53 70 Q105 70 105 53 V14" fill="#8ddacc"/>
+ <ellipse cx="53" cy="52" rx="52" ry="13" fill="#8ddacc" stroke="#66b9ab" stroke-width="4"/>
+ </g>
+ </g>
+ <rect x="1" y="1" width="998" height="398" rx="28" fill="none" stroke="#dce5f0" stroke-width="2"/>
+</svg>
