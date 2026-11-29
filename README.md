@@ -43,7 +43,7 @@
 
 <div align="center">
 
-<img src="./assets/engineering-approach.svg" width="100%" alt="Engineering principles: clarity, verification and reliability." />
+<img src="./assets/engineering-approach-compact.svg" width="100%" alt="How I Build — Clarity, Verification, Reliability." />
 
 </div>
 
