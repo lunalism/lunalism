@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="390" viewBox="0 0 1600 390">
+<title>Byungjin Choi — IT Infrastructure, Product Engineering, iOS and macOS</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fbfcff"/><stop offset=".48" stop-color="#eef5ff"/><stop offset="1" stop-color="#dfeafe"/></linearGradient>
+<linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b5d7ff" stop-opacity=".12"/><stop offset=".6" stop-color="#78baff" stop-opacity=".55"/><stop offset="1" stop-color="#9389f4" stop-opacity=".23"/></linearGradient>
+<linearGradient id="laptop" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff" stop-opacity=".9"/><stop offset="1" stop-color="#91b2f8" stop-opacity=".43"/></linearGradient>
+<clipPath id="clip"><rect width="1600" height="390" rx="28"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1600" height="390" rx="28" fill="url(#bg)"/>
+<path d="M490 390 C765 294 945 368 1138 135 C1303 -31 1513 -15 1660 49 V390Z" fill="url(#ribbon)"/>
+<path d="M754 390 C960 274 1136 345 1306 162 C1427 30 1545 30 1660 9" fill="none" stroke="#ffffff" opacity=".67" stroke-width="8"/>
+<path d="M989 376 C1206 286 1360 322 1632 113" fill="none" stroke="#77b8ff" opacity=".22" stroke-width="18"/>
+<g transform="translate(1225 18) skewX(-12)">
+<rect x="0" y="0" width="274" height="260" rx="28" fill="url(#laptop)" stroke="#ffffff" stroke-width="5"/>
+<rect x="13" y="17" width="248" height="225" rx="19" fill="#b3c9f9" opacity=".22"/>
+<circle cx="140" cy="132" r="35" fill="#ffffff" opacity=".75"/>
+<path d="M82 288 h202 l36 20 H48Z" fill="#9cb8ef" opacity=".36"/>
+</g>
+<g transform="translate(1455 148) rotate(10)">
+<rect width="108" height="217" rx="29" fill="url(#laptop)" stroke="#ffffff" stroke-width="5"/>
+<rect x="11" y="15" width="86" height="187" rx="22" fill="#b4c8fa" opacity=".3"/>
+</g>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif">
+<text x="62" y="123" font-size="82" font-weight="770" letter-spacing="-3" fill="#111827">Byungjin Choi</text>
+<text x="66" y="184" font-size="31" font-weight="510" fill="#475569">IT Infrastructure / Product Engineering / iOS / macOS</text>
+<text x="66" y="243" font-size="25" fill="#586b85">Building useful software and reliable systems for everyday life.</text>
+<rect x="65" y="295" width="291" height="50" rx="19" fill="#ffffff" opacity=".75" stroke="#dce8f9" stroke-width="2"/>
+<text x="87" y="328" font-size="20" font-weight="650" fill="#2563eb">BUILD · EXPLORE · REFINE</text>
+</g>
+</g>
+</svg>

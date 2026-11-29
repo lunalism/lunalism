@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350" viewBox="0 0 1000 350" role="img">
+<title>TSUGINO — Japanese railway journey product card</title>
+<defs><linearGradient id="panelBG" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#edf8ff"/><stop offset=".66" stop-color="#d8eaff"/><stop offset="1" stop-color="#d8eaff"/></linearGradient>
+<linearGradient id="phoneCase" x1="0" y1="0" x2=".2" y2="1"><stop stop-color="#404b63"/><stop offset="1" stop-color="#121c31"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff" stop-opacity=".78"/><stop offset="1" stop-color="#ffffff" stop-opacity=".06"/></linearGradient>
+<clipPath id="panelClip"><rect x="1" y="1" width="998" height="348" rx="28"/></clipPath>
+</defs>
+<g clip-path="url(#panelClip)">
+<rect x="1" y="1" width="998" height="348" rx="28" fill="url(#panelBG)"/>
+<circle cx="918" cy="76" r="180" fill="#ffffff" opacity=".24"/>
+<circle cx="787" cy="252" r="230" fill="#ffffff" opacity=".20"/>
+<svg x="42" y="85" width="170" height="170" viewBox="0 0 1024 1024">
+ <rect width="1024" height="1024" rx="230" fill="#102e65"/>
+ <path d="M30 750 Q150 550 360 630 L530 510 L800 640 L1000 520 V1000 H30Z" fill="#4366ae"/>
+ <rect x="125" y="580" width="775" height="190" rx="15" fill="#9bb3f4"/><rect x="140" y="612" width="744" height="65" fill="#263d7d"/>
+ <rect x="142" y="687" width="739" height="13" fill="#eef2ff"/>
+ <path d="M0 847 H1024" stroke="#f4cb67" stroke-width="20"/>
+ <image x="0" y="0" width="1024" height="1024" href="data:image/webp;base64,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
+jCwszhzzYiPW/HHLEazrRaEAAAA=
+" />
+ </svg><g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif">
+  <text x="227" y="132" font-weight="750" font-size="51" fill="#15202f">TSUGINO</text>
+  <text x="229" y="175" font-size="25" font-weight="570" fill="#58677c">iPhone · Railway Companion</text>
+  <text x="229" y="223" font-size="23" font-weight="460" fill="#6a7686">Your next stop,</text><text x="229" y="256" font-size="23" font-weight="460" fill="#6a7686">always in sight.</text>
+  </g>
+<g transform="translate(683 2) rotate(7 153 196)">
+<rect x="4" y="5" width="303" height="440" rx="48" fill="#203d79" opacity=".25"/>
+<rect x="0" y="0" width="301" height="447" rx="48" fill="#182744" stroke="#596b8b" stroke-width="7"/>
+<rect x="13" y="14" width="276" height="421" rx="37" fill="#f4f8ff"/>
+<path d="M13 55 Q13 14 53 14 H248 Q289 14 289 55 V118 H13Z" fill="#244681"/>
+<rect x="91" y="20" width="119" height="27" rx="15" fill="#10233f"/>
+<text x="151" y="84" font-size="23" font-weight="700" font-family="Arial,sans-serif" fill="white" text-anchor="middle">TSUGINO</text>
+<rect x="29" y="134" width="248" height="233" rx="20" fill="#ffffff" stroke="#d2e1fa" stroke-width="2"/>
+<text x="46" y="174" font-size="25" font-weight="750" font-family="Arial,sans-serif" fill="#274b8b">TOKYO → KYOTO</text>
+<path d="M52 220 H250" stroke="#3481ea" stroke-width="8" stroke-linecap="round"/>
+<circle cx="57" cy="220" r="13" fill="#ffffff" stroke="#3481ea" stroke-width="6"/><circle cx="148" cy="220" r="13" fill="#ffffff" stroke="#3481ea" stroke-width="6"/><circle cx="244" cy="220" r="13" fill="#ffffff" stroke="#3481ea" stroke-width="6"/>
+<text x="42" y="266" font-size="19" font-family="Arial,sans-serif" fill="#4b5d7c">Next stop</text>
+<text x="42" y="306" font-size="29" font-weight="750" font-family="Arial,sans-serif" fill="#24364f">SHINAGAWA</text>
+<rect x="40" y="331" width="218" height="24" rx="11" fill="#eaf3ff"/>
+<circle cx="155" cy="392" r="14" fill="#4d9aed"/>
+</g></g><rect x="1" y="1" width="998" height="348" rx="28" fill="none" stroke="#dce4ee" stroke-width="2"/></svg>

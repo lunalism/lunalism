@@ -1,98 +1,51 @@
 <div align="center">
 
-<img src="./assets/hero-japanese-minimal.svg" width="100%" alt="lunalism — Byungjin Choi. Japanese minimalist design with cherry blossoms and misty mountains." />
+<img src="./assets/hero-bento.svg" alt="Byungjin Choi — IT Infrastructure, Product Engineering, iOS and macOS" width="100%" />
 
-<br>
-
-**[LinkedIn](https://www.linkedin.com/in/byungjinchoi/)** &nbsp; / &nbsp; **[GitHub](https://github.com/lunalism)**
-
-**[Naver Blog](https://blog.naver.com/chrisholic_)** &nbsp; / &nbsp; **[YouTube · ONTHE](https://www.youtube.com/@onthe_song)**
+<a href="https://www.linkedin.com/in/byungjinchoi/"><img src="https://img.shields.io/badge/LinkedIn-Byungjin%20Choi-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/lunalism"><img src="https://img.shields.io/badge/GitHub-@lunalism-24292F?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://blog.naver.com/chrisholic_"><img src="https://img.shields.io/badge/Naver%20Blog-chrisholic__-03C75A?style=flat-square&logo=naver&logoColor=white" alt="Naver Blog" /></a>
+<a href="https://www.youtube.com/@onthe_song"><img src="https://img.shields.io/badge/YouTube-@onthe__song-FF0033?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" /></a>
 
 </div>
 
-<br>
+## <sub>01 / SELECTED WORK</sub> Products
 
-### 01 / PROJECTS
-
----
-
-<table>
-<tr>
-<td width="50%" valign="middle">
-
-<a href="https://github.com/lunalism/Mellow"><img src="./assets/icon-mellow.svg" alt="Mellow camera lens icon" width="84" align="left" /></a>
-
-**01 / [Mellow](https://github.com/lunalism/Mellow)**
-
-<sub>iPhone · Mini Vlog Camera</sub>
-
-<sub>Record small moments, edit lightly, and tell a story.</sub>
-
-</td>
-<td width="50%" valign="middle">
-
-<a href="https://github.com/lunalism/TSUGINO"><img src="./assets/icon-tsugino.webp" alt="TSUGINO Japanese station at night pixel-art icon" width="84" align="left" /></a>
-
-**02 / [TSUGINO](https://github.com/lunalism/TSUGINO)**
-
-<sub>iPhone · Railway Journey Companion</sub>
-
-<sub>In-trip station and transfer guidance, designed for a glance.</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="middle">
-
-<a href="https://github.com/lunalism/ON-THE-FRAME"><img src="./assets/icon-on-the-frame.svg" alt="ON-THE-FRAME black icon with five angled white to gray bars" width="84" align="left" /></a>
-
-**03 / [ON-THE-FRAME](https://github.com/lunalism/ON-THE-FRAME)**
-
-<sub>macOS · Music Visual Editor</sub>
-
-<sub>Music-first timeline editing and audio-reactive visuals. In development.</sub>
-
-</td>
-<td width="50%" valign="middle">
-
-<a href="https://github.com/lunalism/holidays"><img src="./assets/icon-holidays.svg" alt="holidays blue calendar icon" width="84" align="left" /></a>
-
-**04 / [holidays](https://github.com/lunalism/holidays)**
-
-<sub>Open Source · Public-Holiday Calendar Feeds</sub>
-
-<sub>Auditable iCalendar feeds for Korea, Japan and Germany.</sub>
-
-</td>
-</tr>
-</table>
-
-<br>
-
-### 02 / PRACTICE & TOOLS
-
----
+<sub>Independent products and practical open-source tools.</sub>
 
 <div align="center">
 
-<sub>Swift &nbsp; · &nbsp; SwiftUI &nbsp; · &nbsp; AVFoundation &nbsp; · &nbsp; ActivityKit &nbsp; · &nbsp; WidgetKit &nbsp; · &nbsp; TypeScript &nbsp; · &nbsp; React &nbsp; · &nbsp; Next.js</sub>
+<a href="https://github.com/lunalism/Mellow"><img src="./assets/card-mellow-bento.svg" width="49%" alt="Mellow — iPhone mini vlog camera. Visual concept preview." /></a>
+<a href="https://github.com/lunalism/TSUGINO"><img src="./assets/card-tsugino-bento.svg" width="49%" alt="TSUGINO — iPhone Japanese railway journey companion. Visual concept preview." /></a>
 
-<sub>Supabase &nbsp; · &nbsp; GitHub Actions &nbsp; · &nbsp; Xcode &nbsp; · &nbsp; Cursor &nbsp; · &nbsp; Networking &nbsp; · &nbsp; Automation</sub>
+<a href="https://github.com/lunalism/ON-THE-FRAME"><img src="./assets/card-on-the-frame-bento.svg" width="49%" alt="ON-THE-FRAME — macOS music visual editor. Visual concept preview." /></a>
+<a href="https://github.com/lunalism/holidays"><img src="./assets/card-holidays-bento.svg" width="49%" alt="holidays — auditable public-holiday calendar feeds. Visual concept preview." /></a>
 
 </div>
 
-<br>
+<sub>Product interface illustrations are conceptual and do not represent verified screenshots or released functionality.</sub>
 
-### 03 / SMALL PROJECTS
-
----
+## <sub>02 / ENGINEERING</sub> Toolbox
 
 <div align="center">
 
-[Weather](https://github.com/lunalism/Weather) &nbsp; / &nbsp; [timekeeping](https://github.com/lunalism/timekeeping) &nbsp; / &nbsp; [noise](https://github.com/lunalism/noise) &nbsp; / &nbsp; [haileelog](https://github.com/lunalism/haileelog)
-
-<br>
-
-<sub>lunalism &nbsp; — &nbsp; Useful software. Reliable systems. Thoughtfully made.</sub>
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-0D96F6?style=flat-square&logo=swift&logoColor=white)
+![AVFoundation](https://img.shields.io/badge/AVFoundation-64748B?style=flat-square&logo=apple&logoColor=white)
+![ActivityKit](https://img.shields.io/badge/ActivityKit-7C3AED?style=flat-square&logo=apple&logoColor=white)
+![WidgetKit](https://img.shields.io/badge/WidgetKit-7C3AED?style=flat-square&logo=apple&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=nextdotjs&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=flat-square&logo=xcode&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-111827?style=flat-square&logo=cursor&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 </div>
+
+## <sub>03 / EXPERIMENTS</sub> More from the Lab
+
+[Weather](https://github.com/lunalism/Weather) · [timekeeping](https://github.com/lunalism/timekeeping) · [noise](https://github.com/lunalism/noise) · [haileelog](https://github.com/lunalism/haileelog)
+
+<sub>Reliable systems. Useful products. Continuous learning.</sub>
