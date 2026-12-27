@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230" role="img" aria-label="holidays - public holiday calendar feeds">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#edf9ff"/><stop offset="1" stop-color="#d7eaff"/></linearGradient></defs>
+<rect x="1" y="1" width="998" height="228" rx="27" fill="url(#bg)" stroke="#dce5f0" stroke-width="2"/>
+<circle cx="960" cy="-14" r="154" fill="#ffffff" opacity=".25"/>
+
+<text x="39" y="50" font-size="18" font-weight="720" fill="#7790ad" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" letter-spacing="2">OPEN SOURCE</text>
+<text x="38" y="106" font-size="47" font-weight="780" fill="#19283b" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" >holidays</text>
+<text x="40" y="148" font-size="23" font-weight="590" fill="#63758a" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" >Korea · Japan · Germany</text>
+<text x="40" y="187" font-size="20" font-weight="480" fill="#77879a" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" >Public holiday calendar feeds</text>
+<text x="775" y="193" font-size="36" font-weight="750" fill="#728ba6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" text-anchor="end">↗</text>
+<svg x="806" y="35" width="160" height="160" viewBox="0 0 1024 1024">
+<defs>
+ <linearGradient id="ic" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d9efff"/><stop offset=".5" stop-color="#7bc5ff"/><stop offset="1" stop-color="#245bdc"/></linearGradient>
+ <linearGradient id="head" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#41aafa"/><stop offset="1" stop-color="#1266d8"/></linearGradient>
+ <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#e8f3ff"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="16"/></filter>
+</defs>
+<rect width="1024" height="1024" rx="238" fill="url(#ic)"/>
+<rect x="155" y="237" width="728" height="643" rx="110" fill="#042b70" opacity=".28" filter="url(#shadow)"/>
+<rect x="150" y="205" width="724" height="639" rx="106" fill="url(#paper)"/>
+<path d="M256 205 H768 Q874 205 874 315 V382 H150 V311 Q150 205 256 205Z" fill="url(#head)"/>
+<rect x="292" y="140" width="76" height="170" rx="38" fill="#f5faff" stroke="#b6dcff" stroke-width="9"/>
+<rect x="656" y="140" width="76" height="170" rx="38" fill="#f5faff" stroke="#b6dcff" stroke-width="9"/>
+<g fill="#cbdcf0">
+<rect x="233" y="447" width="109" height="99" rx="24"/><rect x="381" y="447" width="109" height="99" rx="24"/><rect x="530" y="447" width="109" height="99" rx="24"/><rect x="678" y="447" width="109" height="99" rx="24"/>
+<rect x="233" y="585" width="109" height="99" rx="24"/><rect x="381" y="585" width="109" height="99" rx="24"/><rect x="530" y="585" width="109" height="99" rx="24"/><rect x="678" y="585" width="109" height="99" rx="24"/>
+</g>
+<rect x="530" y="585" width="109" height="99" rx="24" fill="#287fe5"/>
+<path d="M584.5 606 l12 24 26 4 -19 18 5 27 -24 -13 -24 13 5 -27 -19 -18 26 -4z" fill="white" transform="translate(0,-4) scale(1,1)"/>
+</svg></svg>

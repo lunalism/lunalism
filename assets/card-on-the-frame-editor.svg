@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350" viewBox="0 0 1000 350" role="img">
+<title>ON THE FRAME — macOS video editor, in development</title>
+<defs><linearGradient id="panelBG" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#f3f0ff"/><stop offset=".66" stop-color="#e5dcff"/><stop offset="1" stop-color="#e5dcff"/></linearGradient>
+<linearGradient id="phoneCase" x1="0" y1="0" x2=".2" y2="1"><stop stop-color="#404b63"/><stop offset="1" stop-color="#121c31"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff" stop-opacity=".78"/><stop offset="1" stop-color="#ffffff" stop-opacity=".06"/></linearGradient>
+<clipPath id="panelClip"><rect x="1" y="1" width="998" height="348" rx="28"/></clipPath>
+</defs>
+<g clip-path="url(#panelClip)">
+<rect x="1" y="1" width="998" height="348" rx="28" fill="url(#panelBG)"/>
+<circle cx="918" cy="76" r="180" fill="#ffffff" opacity=".24"/>
+<circle cx="787" cy="252" r="230" fill="#ffffff" opacity=".20"/>
+<svg x="42" y="85" width="170" height="170" viewBox="0 0 1024 1024">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#060606"/><stop offset=".55" stop-color="#000000"/><stop offset="1" stop-color="#111111"/></linearGradient>
+ <linearGradient id="g1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#efefef"/></linearGradient>
+ <linearGradient id="g2"><stop stop-color="#e0e0e0"/><stop offset="1" stop-color="#c8c8c8"/></linearGradient>
+ <linearGradient id="g3"><stop stop-color="#bcbcbc"/><stop offset="1" stop-color="#9b9b9b"/></linearGradient>
+ <linearGradient id="g4"><stop stop-color="#979797"/><stop offset="1" stop-color="#777777"/></linearGradient>
+ <linearGradient id="g5"><stop stop-color="#656565"/><stop offset="1" stop-color="#444444"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="1024" height="1024" rx="242" fill="url(#bg)"/>
+<path d="M185 390 Q185 382 195 382 L282 382 Q290 382 291 391 L291 793 Q291 803 281 803 L196 803 Q185 803 185 793Z" fill="url(#g1)"/>
+<path d="M328 341 Q328 331 340 331 L418 331 Q427 331 429 341 L429 708 Q429 718 420 718 L338 718 Q328 718 328 709Z" fill="url(#g2)"/>
+<path d="M470 302 Q471 294 481 293 L553 286 Q565 286 567 296 L593 622 Q595 630 585 631 L504 635 Q495 635 492 626Z" fill="url(#g3)"/>
+<path d="M612 267 Q612 259 622 257 L687 246 Q696 245 699 255 L745 556 Q746 565 736 566 L665 576 Q656 577 654 568Z" fill="url(#g4)"/>
+<path d="M751 234 Q752 224 763 222 L817 210 Q825 209 830 217 L895 462 Q897 470 887 473 L831 486 Q822 488 819 479Z" fill="url(#g5)"/>
+</svg><g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif">
+  <text x="227" y="132" font-weight="750" font-size="46" letter-spacing="-1" fill="#15202f">ON THE FRAME</text>
+  <text x="229" y="175" font-size="25" font-weight="570" fill="#58677c">macOS · Video Editor</text>
+  <text x="229" y="223" font-size="23" font-weight="460" fill="#6a7686">Footage, sound and</text><text x="229" y="256" font-size="23" font-weight="460" fill="#6a7686">subtitles in one timeline.</text>
+  <rect x="229" y="279" width="206" height="38" rx="15" fill="#ffffff" opacity=".85" stroke="#d6c9f7" stroke-width="2"/><text x="332" y="304" text-anchor="middle" font-size="17" font-weight="680" fill="#6847c0">IN DEVELOPMENT</text>
+  </g>
+<g transform="translate(640 88) rotate(-5 220 125)">
+<rect x="8" y="10" width="478" height="265" rx="25" fill="#2e2745" opacity=".22"/>
+<rect width="478" height="265" rx="25" fill="#242836" stroke="#596072" stroke-width="5"/>
+<path d="M0 25 Q0 0 25 0 H452 Q478 0 478 25 V44 H0Z" fill="#303443"/>
+<circle cx="25" cy="24" r="8" fill="#ff726f"/><circle cx="51" cy="24" r="8" fill="#f8c65e"/><circle cx="77" cy="24" r="8" fill="#6ad990"/>
+<rect x="14" y="53" width="110" height="187" rx="6" fill="#353949"/>
+<rect x="25" y="71" width="80" height="8" rx="4" fill="#6d7382" opacity=".7"/><rect x="25" y="99" width="80" height="8" rx="4" fill="#6d7382" opacity=".7"/><rect x="25" y="127" width="80" height="8" rx="4" fill="#6d7382" opacity=".7"/><rect x="25" y="155" width="80" height="8" rx="4" fill="#6d7382" opacity=".7"/><rect x="25" y="183" width="80" height="8" rx="4" fill="#6d7382" opacity=".7"/>
+<rect x="134" y="53" width="328" height="149" rx="5" fill="#121522"/>
+<path d="M134 172 Q198 112 252 158 Q318 96 384 146 Q428 122 462 150 V197 Q462 202 457 202 H139 Q134 202 134 197Z" fill="#46507c"/><circle cx="405" cy="88" r="15" fill="#e9dcff"/>
+<rect x="222" y="178" width="152" height="10" rx="5" fill="#ffffff" opacity=".9"/>
+<rect x="134" y="211" width="150" height="11" rx="4" fill="#c3b0ff"/><rect x="290" y="211" width="172" height="11" rx="4" fill="#9a83e6"/>
+<rect x="134" y="227" width="262" height="11" rx="4" fill="#5f8fd9"/>
+<rect x="176" y="243" width="92" height="9" rx="4" fill="#e6b277"/><rect x="288" y="243" width="126" height="9" rx="4" fill="#e6b277"/>
+<path d="M300 206 V256" stroke="#ffffff" stroke-width="3"/>
+</g></g><rect x="1" y="1" width="998" height="348" rx="28" fill="none" stroke="#dce4ee" stroke-width="2"/></svg>

@@ -1,45 +1,45 @@
 <div align="center">
 
-<img src="./assets/hero-bento.svg" alt="Byungjin Choi — IT Infrastructure, Product Engineering, iOS and macOS" width="100%" />
+<img src="./assets/hero-chris.svg" alt="Chris — independent maker of coconenne. iOS, macOS, web and IT infrastructure." width="100%" />
 
-<a href="https://www.linkedin.com/in/byungjinchoi/"><img src="https://img.shields.io/badge/LinkedIn-Byungjin%20Choi-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/lunalism"><img src="https://img.shields.io/badge/GitHub-@lunalism-24292F?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://coconenne.net"><img src="https://img.shields.io/badge/Website-coconenne.net-1F4A38?style=flat-square" alt="coconenne.net" /></a>
+<a href="https://www.linkedin.com/in/byungjinchoi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://blog.naver.com/chrisholic_"><img src="https://img.shields.io/badge/Naver%20Blog-chrisholic__-03C75A?style=flat-square&logo=naver&logoColor=white" alt="Naver Blog" /></a>
 <a href="https://www.youtube.com/@onthe_song"><img src="https://img.shields.io/badge/YouTube-@onthe__song-FF0033?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" /></a>
 
 </div>
 
+Hi, I'm Chris. I plan, design and build my own products, then release them and keep them running.
+
 ## <sub>01 / SELECTED WORK</sub> Products
 
-<sub>Independent products and practical open-source tools.</sub>
+<a href="https://coconenne.net/en/apps/mellow"><img src="./assets/card-mellow-featured.svg" width="100%" alt="Mellow — short vlogs on iPhone, a few seconds at a time. Available on the App Store." /></a>
+
+**Mellow** is my iPhone app for making short vlogs. Record a few seconds at a time or import clips from Photos, trim and arrange them, add captions and music, and save one finished video.
+
+<sub>SwiftUI &nbsp;·&nbsp; iOS 18 or later &nbsp;·&nbsp; English, Korean, Japanese</sub>
+
+**[App Store](https://apps.apple.com/app/id6851109478)** &nbsp;·&nbsp; [Website](https://coconenne.net/en/apps/mellow) &nbsp;·&nbsp; [GitHub](https://github.com/lunalism/Mellow)
 
 <div align="center">
 
-<a href="https://github.com/lunalism/Mellow"><img src="./assets/card-mellow-bento.svg" width="49%" alt="Mellow — iPhone mini vlog camera. Visual concept preview." /></a>
-<a href="https://github.com/lunalism/TSUGINO"><img src="./assets/card-tsugino-bento.svg" width="49%" alt="TSUGINO — iPhone Japanese railway journey companion. Visual concept preview." /></a>
-
-<a href="https://github.com/lunalism/ON-THE-FRAME"><img src="./assets/card-on-the-frame-bento.svg" width="49%" alt="ON-THE-FRAME — macOS music visual editor. Visual concept preview." /></a>
-<a href="https://github.com/lunalism/holidays"><img src="./assets/card-holidays-bento.svg" width="49%" alt="holidays — auditable public-holiday calendar feeds. Visual concept preview." /></a>
+<a href="https://coconenne.net/en/projects"><img src="./assets/card-on-the-frame-editor.svg" width="49%" alt="ON THE FRAME — macOS video editor for footage, sound and subtitles in one timeline. In development." /></a>
+<a href="https://coconenne.net/en"><img src="./assets/card-coconenne.svg" width="49%" alt="coconenne — my portfolio and store for apps, handwriting workbooks, digital diaries and creative projects." /></a>
 
 </div>
 
-<sub>Product interface illustrations are conceptual and do not represent verified screenshots or released functionality.</sub>
+<sub>Card artwork is illustrated and does not show actual app screens.</sub>
 
-## <sub>02 / ENGINEERING</sub> Behind the Build
-
-<sub>More than a technology list — the problems I work on, the systems behind them, and the approach I take.</sub>
+## <sub>02 / OPEN SOURCE</sub> More on GitHub
 
 <div align="center">
 
-<img src="./assets/engineering-native-detailed.svg" width="49%" alt="Native Experiences — Swift, SwiftUI, ActivityKit, WidgetKit. Mellow and TSUGINO." />
-<img src="./assets/engineering-media-detailed.svg" width="49%" alt="Media Engineering — AVFoundation, timeline editing, preview, export and Spectrum. ON-THE-FRAME and Mellow." />
-
-<img src="./assets/engineering-web-detailed.svg" width="49%" alt="Web and Data — TypeScript, React, iCalendar and APIs. holidays and RaceWeather." />
-<img src="./assets/engineering-infra-detailed.svg" width="49%" alt="Infrastructure — networking, monitoring, automation and race-weekend operations. timekeeping and Weather." />
+<a href="https://github.com/lunalism/holidays"><img src="./assets/lab-holidays-bento.svg" width="49%" alt="holidays — public holiday calendar feeds for Korea, Japan and Germany." /></a>
+<a href="https://github.com/lunalism/haileelog"><img src="./assets/lab-haileelog-bento.svg" width="49%" alt="haileelog — profile README archive." /></a>
 
 </div>
 
-<sub>**Engineering notes:** Native UX that stays out of the way; audio/video features built around repeatable workflows; source-aware information; and operational tools designed to be understandable under pressure.</sub>
+## <sub>03 / ENGINEERING</sub> Behind the Build
 
 <div align="center">
 
@@ -47,26 +47,20 @@
 
 </div>
 
-## <sub>03 / EXPERIMENTS</sub> More from the Lab
-
-<sub>Smaller things I build, try, and learn from — ranging from race-weekend displays to browser experiments.</sub>
-
 <div align="center">
 
-<a href="https://github.com/lunalism/Weather"><img src="./assets/lab-weather-bento.svg" width="49%" alt="Weather — RaceWeather circuit weather and satellite display project." /></a>
-<a href="https://github.com/lunalism/timekeeping"><img src="./assets/lab-timekeeping-bento.svg" width="49%" alt="timekeeping — race weekend NOW and NEXT event display." /></a>
+<img src="./assets/engineering-native-products.svg" width="49%" alt="Native Experiences — Swift, SwiftUI, AVFoundation, PhotosUI. Applied in Mellow." />
+<img src="./assets/engineering-media-products.svg" width="49%" alt="Media Engineering — video, audio and subtitles with AVFoundation. Applied in Mellow and ON THE FRAME." />
 
-<a href="https://github.com/lunalism/noise"><img src="./assets/lab-noise-bento.svg" width="49%" alt="noise / dBmeter — browser audio level dashboard with live waveform." /></a>
-<a href="https://github.com/lunalism/haileelog"><img src="./assets/lab-haileelog-bento.svg" width="49%" alt="haileelog — profile README archive." /></a>
+<img src="./assets/engineering-web-products.svg" width="49%" alt="Web and Data — TypeScript, React, iCalendar and APIs. Applied in coconenne and holidays." />
+<img src="./assets/engineering-infra-operations.svg" width="49%" alt="Infrastructure — networking, monitoring and automation. Applied in coconenne and IT infrastructure work." />
 
 </div>
-
-<sub>Cards are design illustrations, not verified application screenshots.</sub>
 
 ---
 
 <div align="center">
 
-<sub>**LUNALISM** &nbsp; · &nbsp; Reliable systems &nbsp; / &nbsp; Useful products &nbsp; / &nbsp; Continuous learning</sub>
+<sub>**Chris** &nbsp; · &nbsp; <a href="https://coconenne.net">coconenne.net</a></sub>
 
 </div>

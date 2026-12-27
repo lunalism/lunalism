@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350" viewBox="0 0 1000 350" role="img">
+<title>coconenne — portfolio and digital goods store</title>
+<defs><linearGradient id="panelBG" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#f7f8ee"/><stop offset="1" stop-color="#dcebdd"/></linearGradient>
+<clipPath id="panelClip"><rect x="1" y="1" width="998" height="348" rx="28"/></clipPath></defs>
+<g clip-path="url(#panelClip)">
+<rect x="1" y="1" width="998" height="348" fill="url(#panelBG)"/>
+<circle cx="918" cy="76" r="180" fill="#ffffff" opacity=".28"/><circle cx="787" cy="252" r="230" fill="#ffffff" opacity=".22"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif">
+<text x="48" y="132" font-weight="760" font-size="56" letter-spacing="-1.5" fill="#1f4a38">coconenne<tspan fill="#d9835b">.</tspan></text>
+<text x="50" y="175" font-size="25" font-weight="570" fill="#53695d">Portfolio · Digital Goods Store</text>
+<text x="50" y="223" font-size="23" font-weight="460" fill="#61736a">Apps, handwriting workbooks,</text><text x="50" y="256" font-size="23" font-weight="460" fill="#61736a">digital diaries and projects.</text>
+<rect x="50" y="279" width="196" height="38" rx="15" fill="#ffffff" opacity=".85" stroke="#c4dbc9" stroke-width="2"/><text x="148" y="304" text-anchor="middle" font-size="17" font-weight="680" fill="#2f6b50">coconenne.net</text>
+</g>
+<g transform="translate(560 64) rotate(-4 220 130)">
+<rect x="8" y="10" width="440" height="300" rx="25" fill="#2c4a3b" opacity=".14"/><rect width="440" height="300" rx="25" fill="#fffefa" stroke="#a9c7b2" stroke-width="5"/>
+<path d="M0 25 Q0 0 25 0 H415 Q440 0 440 25 V42 H0Z" fill="#cfe2d3"/><circle cx="25" cy="22" r="8" fill="#f0a5a5"/><circle cx="51" cy="22" r="8" fill="#efcea2"/><circle cx="77" cy="22" r="8" fill="#aadcc9"/>
+<rect x="24" y="62" width="150" height="14" rx="7" fill="#1f4a38"/><rect x="24" y="86" width="230" height="9" rx="4" fill="#c5d3c9"/>
+<g transform="translate(24 116)"><rect width="120" height="150" rx="14" fill="#fbe0d0"/><rect x="36" y="24" width="48" height="92" rx="12" fill="#3b4250"/><circle cx="60" cy="70" r="14" fill="#f3a38a"/></g>
+<g transform="translate(158 116)"><rect width="120" height="150" rx="14" fill="#e5ecf8"/><rect x="26" y="22" width="68" height="100" rx="5" fill="#ffffff" stroke="#b9c8e0" stroke-width="3"/><path d="M38 48 H82 M38 68 H82 M38 88 H70" stroke="#8ea6cc" stroke-width="4" stroke-linecap="round"/></g>
+<g transform="translate(292 116)"><rect width="120" height="150" rx="14" fill="#f3e6f1"/><rect x="26" y="22" width="68" height="100" rx="8" fill="#b98fb2"/><rect x="34" y="22" width="5" height="100" fill="#9a6f94"/><rect x="50" y="46" width="34" height="8" rx="4" fill="#ffffff"/></g>
+</g></g><rect x="1" y="1" width="998" height="348" rx="28" fill="none" stroke="#dce4ee" stroke-width="2"/></svg>
