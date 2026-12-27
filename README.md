@@ -23,7 +23,7 @@ Hi, I'm Chris. I plan, design and build my own products, then release them and k
 
 <div align="center">
 
-<a href="https://coconenne.net/en/projects"><img src="./assets/card-on-the-frame-editor.svg" width="49%" alt="ON THE FRAME — macOS video editor for footage, sound and subtitles in one timeline. In development." /></a>
+<a href="https://github.com/lunalism/ON-THE-FRAME"><img src="./assets/card-on-the-frame-editor.svg" width="49%" alt="ON THE FRAME — macOS video editor for footage, sound and subtitles in one timeline. In development." /></a>
 <a href="https://coconenne.net/en"><img src="./assets/card-coconenne.svg" width="49%" alt="coconenne — my portfolio and store for apps, handwriting workbooks, digital diaries and creative projects." /></a>
 
 </div>
